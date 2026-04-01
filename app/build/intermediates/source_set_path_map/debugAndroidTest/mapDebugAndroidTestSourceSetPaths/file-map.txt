@@ -1,0 +1,4 @@
+com.doccapture.test.app-androidTest-0 C:\Users\Ermias A\Downloads\DocCapture\DocCapture\app\build\generated\res\resValues\androidTest\debug
+com.doccapture.test.app-mergeDebugAndroidTestResources-1 C:\Users\Ermias A\Downloads\DocCapture\DocCapture\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.doccapture.test.app-mergeDebugAndroidTestResources-2 C:\Users\Ermias A\Downloads\DocCapture\DocCapture\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.doccapture.test.app-debugAndroidTest-3 C:\Users\Ermias A\Downloads\DocCapture\DocCapture\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

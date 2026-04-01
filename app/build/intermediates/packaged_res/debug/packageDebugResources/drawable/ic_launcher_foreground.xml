@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Document icon centered in adaptive icon safe zone -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,24L36,24C34.9,24 34,24.9 34,26v56c0,1.1 0.9,2 2,2h36c1.1,0 2,-0.9 2,-2V38L58,24zM66,78H42v-4h24v4zM66,70H42v-4h24v4zM56,42V27l15,15H56z" />
+</vector>

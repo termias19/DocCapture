@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DocCapture</string>
+    <string name="tile_label">Doc Capture</string>
+    <string name="capture_on">Capturing...</string>
+    <string name="capture_off">Off</string>
+</resources>

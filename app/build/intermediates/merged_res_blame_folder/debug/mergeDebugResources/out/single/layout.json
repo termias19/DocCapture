@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.doccapture.app-mergeDebugResources-48:/layout/item_document.xml",
+        "source": "com.doccapture.app-main-51:/layout/item_document.xml"
+    },
+    {
+        "merged": "com.doccapture.app-mergeDebugResources-48:/layout/activity_main.xml",
+        "source": "com.doccapture.app-main-51:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.doccapture.app-mergeDebugResources-48:/layout/activity_history.xml",
+        "source": "com.doccapture.app-main-51:/layout/activity_history.xml"
+    }
+]

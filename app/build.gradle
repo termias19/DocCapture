@@ -1,0 +1,59 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'com.doccapture'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.doccapture"
+        minSdk 30          // Android 11 — Pixel 4a ships with this
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildFeatures {
+        viewBinding true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+
+    // Required for Apache POI
+    packaging {
+        resources {
+            excludes += ['META-INF/DEPENDENCIES', 'META-INF/LICENSE', 'META-INF/NOTICE']
+        }
+    }
+}
+
+dependencies {
+    // Core Android
+    implementation 'androidx.core:core-ktx:1.12.0'
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.11.0'
+
+    // WorkManager — battery-friendly background processing
+    implementation 'androidx.work:work-runtime-ktx:2.9.0'
+
+    // Google ML Kit — on-device OCR (FREE, no API key needed)
+    implementation 'com.google.mlkit:text-recognition:16.0.0'
+
+    // PDF creation
+    implementation 'com.itextpdf:itext7-core:7.2.5'
+
+    // DOCX/PPTX creation
+    implementation 'org.apache.poi:poi-ooxml:5.2.5'
+
+    // Preferences
+    implementation 'androidx.preference:preference-ktx:1.2.1'
+}

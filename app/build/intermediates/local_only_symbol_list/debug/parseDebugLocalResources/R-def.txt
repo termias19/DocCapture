@@ -1,0 +1,25 @@
+R_DEF: Internal format may change without notice
+local
+color ic_launcher_background
+drawable badge_background
+drawable ic_doc_capture
+drawable ic_launcher_foreground
+id btn_view_documents
+id doc_count
+id doc_icon
+id doc_info
+id doc_name
+id documents_list
+id empty_view
+id format_spinner
+id output_path
+layout activity_history
+layout activity_main
+layout item_document
+mipmap ic_launcher
+string app_name
+string capture_off
+string capture_on
+string tile_label
+style Theme.DocCapture
+xml file_paths

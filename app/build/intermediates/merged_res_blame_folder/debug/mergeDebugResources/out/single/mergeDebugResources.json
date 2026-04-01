@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "com.doccapture.app-debug-49:/layout_activity_main.xml.flat",
+        "source": "com.doccapture.app-main-51:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.doccapture.app-debug-49:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.doccapture.app-main-51:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.doccapture.app-debug-49:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.doccapture.app-main-51:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.doccapture.app-debug-49:/layout_activity_history.xml.flat",
+        "source": "com.doccapture.app-main-51:/layout/activity_history.xml"
+    },
+    {
+        "merged": "com.doccapture.app-debug-49:/drawable_badge_background.xml.flat",
+        "source": "com.doccapture.app-main-51:/drawable/badge_background.xml"
+    },
+    {
+        "merged": "com.doccapture.app-debug-49:/drawable_ic_doc_capture.xml.flat",
+        "source": "com.doccapture.app-main-51:/drawable/ic_doc_capture.xml"
+    },
+    {
+        "merged": "com.doccapture.app-debug-49:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.doccapture.app-main-51:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.doccapture.app-debug-49:/xml_file_paths.xml.flat",
+        "source": "com.doccapture.app-main-51:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.doccapture.app-debug-49:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.doccapture.app-main-51:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.doccapture.app-debug-49:/layout_item_document.xml.flat",
+        "source": "com.doccapture.app-main-51:/layout/item_document.xml"
+    },
+    {
+        "merged": "com.doccapture.app-debug-49:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.doccapture.app-main-51:/mipmap-xhdpi/ic_launcher.png"
+    }
+]
